@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+
+# Each person's own local settings (e.g. a different SQL Server connection string)
+appsettings.Development.json

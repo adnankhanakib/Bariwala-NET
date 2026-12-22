@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Bariwala.csproj" />
+  <Project Path="Bariwala.BLL/Bariwala.BLL.csproj" />
+  <Project Path="Bariwala.DAL/Bariwala.DAL.csproj" />
+</Solution>
