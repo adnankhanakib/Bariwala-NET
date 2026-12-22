@@ -19,10 +19,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Compile Remove="Bariwala.BLL\**;Bariwala.DAL\**" />
-    <Content Remove="Bariwala.BLL\**;Bariwala.DAL\**" />
-    <EmbeddedResource Remove="Bariwala.BLL\**;Bariwala.DAL\**" />
-    <None Remove="Bariwala.BLL\**;Bariwala.DAL\**" />
+    <Compile Remove="Bariwala.BLL\**;Bariwala.DAL\**;Bariwala.API\**" />
+    <Content Remove="Bariwala.BLL\**;Bariwala.DAL\**;Bariwala.API\**" />
+    <EmbeddedResource Remove="Bariwala.BLL\**;Bariwala.DAL\**;Bariwala.API\**" />
+    <None Remove="Bariwala.BLL\**;Bariwala.DAL\**;Bariwala.API\**" />
   </ItemGroup>
 
 </Project>
